@@ -1,0 +1,7 @@
+torch>=2.2
+torch-geometric>=2.4
+transformers>=4.40
+scikit-learn>=1.3
+numpy>=1.24
+slither-analyzer>=0.10
+solc-select>=1.0

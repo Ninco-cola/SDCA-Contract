@@ -1,0 +1,116 @@
+{
+  "dataset": {
+    "source_files": 2185,
+    "graph_instances": 5219,
+    "split_sources": {
+      "train": 1524,
+      "val": 325,
+      "test": 336
+    },
+    "split_graphs": {
+      "train": 3654,
+      "val": 787,
+      "test": 778
+    }
+  },
+  "main": {
+    "graph_level": {
+      "accuracy": 0.845758,
+      "macro_f1": 0.846,
+      "weighted_f1": 0.842906,
+      "macro_precision": 0.851074,
+      "macro_recall": 0.849054
+    },
+    "source_level": {
+      "accuracy": 0.922619,
+      "macro_f1": 0.902096,
+      "weighted_f1": 0.920244,
+      "macro_precision": 0.911063,
+      "macro_recall": 0.897863
+    }
+  },
+  "ablations": {
+    "no_gat": {
+      "graph_macro_f1": 0.783703,
+      "source_macro_f1": 0.856014
+    },
+    "no_codebert": {
+      "graph_macro_f1": 0.679823,
+      "source_macro_f1": 0.816789
+    }
+  },
+  "fusion": {
+    "sdca": {
+      "graph_macro_f1": 0.846,
+      "source_macro_f1": 0.902096
+    },
+    "gated": {
+      "graph_macro_f1": 0.838334,
+      "source_macro_f1": 0.890921
+    },
+    "max": {
+      "graph_macro_f1": 0.827644,
+      "source_macro_f1": 0.902462
+    },
+    "crossatt": {
+      "graph_macro_f1": 0.682094,
+      "source_macro_f1": 0.822119
+    }
+  },
+  "text_encoders": {
+    "codebert": {
+      "graph_macro_f1": 0.846,
+      "source_macro_f1": 0.902096
+    },
+    "bert": {
+      "graph_macro_f1": 0.822134,
+      "source_macro_f1": 0.889458
+    },
+    "distilbert": {
+      "graph_macro_f1": 0.822388,
+      "source_macro_f1": 0.884736
+    },
+    "albert": {
+      "graph_macro_f1": 0.754632,
+      "source_macro_f1": 0.832134
+    }
+  },
+  "unimodal": {
+    "codebert_only": {
+      "graph_macro_f1": 0.781673,
+      "source_macro_f1": 0.842301
+    },
+    "transformerconv_only": {
+      "graph_macro_f1": 0.634844,
+      "source_macro_f1": 0.745673
+    }
+  },
+  "contractward_comparison": {
+    "common_test_sources": 307,
+    "sdca_contract": {
+      "accuracy": 0.921824,
+      "macro_f1": 0.900951,
+      "weighted_f1": 0.918874
+    },
+    "contractward_style": {
+      "accuracy": 0.885993,
+      "macro_f1": 0.861864,
+      "weighted_f1": 0.889269
+    }
+  },
+  "smartcheck_comparison": {
+    "matched_sources_per_check": 224,
+    "tx_origin_misuse": {
+      "sdca_f1": 0.952381,
+      "smartcheck_f1": 0.933333
+    },
+    "unchecked_send": {
+      "sdca_f1": 0.875,
+      "smartcheck_f1": 0.3
+    },
+    "timestamp_dependence_exact_time": {
+      "sdca_f1": 0.852459,
+      "smartcheck_f1": 0.681818
+    }
+  }
+}
